@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f420c2da-847c-4efa-8a31-518dcb1c0da0" name="更改" comment="fix:字符类型/字符串拼接">
-      <change afterPath="$PROJECT_DIR$/src/python_study01/ifelse.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/python_study01/input_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/python_study01/matchCase_test.py" afterDir="false" />
+    <list default="true" id="f420c2da-847c-4efa-8a31-518dcb1c0da0" name="更改" comment="fix:输出/条件控制/模式匹配">
+      <change afterPath="$PROJECT_DIR$/src/python_study01/for_test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/python_study01/while_test.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,61 +43,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4172921140207123E-12" />
-      <entry key="MS500" value="0.004268663043363095" />
-      <entry key="S2" value="0.2556071326524806" />
-      <entry key="S5" value="0.579467639111776" />
-      <entry key="S10" value="0.7612277183023329" />
-      <entry key="S30" value="0.9130720498196929" />
-      <entry key="S60" value="0.9583597102368162" />
-      <entry key="M2" value="1.296804577541123" />
-      <entry key="M5" value="8.850799043733401" />
-      <entry key="M10" value="28.362139274550067" />
-      <entry key="M15" value="45.59317579982271" />
-      <entry key="M30" value="87.18677869070585" />
-      <entry key="H1" value="150.64785043887076" />
-      <entry key="H2" value="233.16451338684644" />
-      <entry key="H4" value="320.43405924669617" />
-      <entry key="D1" value="458.9793738920346" />
-      <entry key="W1" value="493.7675190754365" />
+      <entry key="MS100" value="8.79368890834549E-216" />
+      <entry key="MS500" value="9.746175342717767E-44" />
+      <entry key="S2" value="1.7821612888561795E-11" />
+      <entry key="S5" value="6.728277971847448E-5" />
+      <entry key="S10" value="0.01743313838819429" />
+      <entry key="S30" value="1.0410158823141389" />
+      <entry key="S60" value="3.6294724764516553" />
+      <entry key="M2" value="9.011361361223978" />
+      <entry key="M5" value="21.196033949561567" />
+      <entry key="M10" value="33.538376001739984" />
+      <entry key="M15" value="42.598379424730375" />
+      <entry key="M30" value="65.11050956187299" />
+      <entry key="H1" value="108.67033008022446" />
+      <entry key="H2" value="197.2141739864962" />
+      <entry key="H4" value="326.88262522916705" />
+      <entry key="D1" value="590.4455535755176" />
+      <entry key="W1" value="666.0805694678572" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000001553442495" />
-      <entry key="S60" value="1.001074324573424" />
-      <entry key="M2" value="1.116841158979961" />
-      <entry key="M5" value="3.659166445747685" />
-      <entry key="M10" value="10.025986249006348" />
-      <entry key="M15" value="15.849255394824986" />
-      <entry key="M30" value="30.685096058912716" />
-      <entry key="H1" value="52.66840939808438" />
-      <entry key="H2" value="78.53966178600967" />
-      <entry key="H4" value="103.57578960393396" />
-      <entry key="D1" value="141.12969668372347" />
-      <entry key="W1" value="150.35304879140244" />
+      <entry key="S2" value="1.0000000014695718" />
+      <entry key="S5" value="1.0003054675140002" />
+      <entry key="S10" value="1.0207034932257326" />
+      <entry key="S30" value="1.492201799129663" />
+      <entry key="S60" value="2.671276756529462" />
+      <entry key="M2" value="5.541820841796747" />
+      <entry key="M5" value="12.224722272709181" />
+      <entry key="M10" value="18.434264527668137" />
+      <entry key="M15" value="22.872752771498266" />
+      <entry key="M30" value="34.5279664112796" />
+      <entry key="H1" value="57.65816198241441" />
+      <entry key="H2" value="98.36538810996807" />
+      <entry key="H4" value="149.3449328940078" />
+      <entry key="D1" value="240.12824278127815" />
+      <entry key="W1" value="264.5566384996593" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.010720270502575E-4" />
-      <entry key="MS500" value="0.18647861236975097" />
-      <entry key="S2" value="0.9083704044137118" />
-      <entry key="S5" value="1.422370528928385" />
-      <entry key="S10" value="1.6792619291316933" />
-      <entry key="S30" value="1.884950438832961" />
-      <entry key="S60" value="1.9452445484357725" />
-      <entry key="M2" value="2.405099756226312" />
-      <entry key="M5" value="12.493636890869109" />
-      <entry key="M10" value="38.36352092220486" />
-      <entry key="M15" value="61.4159771178094" />
-      <entry key="M30" value="117.84518035255905" />
-      <entry key="H1" value="203.29188911935734" />
-      <entry key="H2" value="311.68504005659815" />
-      <entry key="H4" value="423.9967946123683" />
-      <entry key="D1" value="600.1060055451816" />
-      <entry key="W1" value="644.1200985498011" />
+      <entry key="MS100" value="0.003239529475837663" />
+      <entry key="MS500" value="0.31775792232641664" />
+      <entry key="S2" value="0.750799711987401" />
+      <entry key="S5" value="0.8920029601906161" />
+      <entry key="S10" value="0.9806170531168865" />
+      <entry key="S30" value="2.4997497743183303" />
+      <entry key="S60" value="6.262424375351727" />
+      <entry key="M2" value="14.497837445064013" />
+      <entry key="M5" value="33.35611413712197" />
+      <entry key="M10" value="51.91981262677173" />
+      <entry key="M15" value="65.42591394967123" />
+      <entry key="M30" value="99.60197025422308" />
+      <entry key="H1" value="166.29680059774222" />
+      <entry key="H2" value="295.5525086696833" />
+      <entry key="H4" value="476.207106597067" />
+      <entry key="D1" value="830.5683175856693" />
+      <entry key="W1" value="930.6363450891914" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -115,11 +114,13 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.01.first.executor": "Run",
     "Python.change_type.executor": "Run",
+    "Python.for_test.executor": "Run",
     "Python.ifelse.executor": "Run",
     "Python.input_test.executor": "Run",
     "Python.matchCase_test.executor": "Run",
     "Python.py_type.executor": "Run",
     "Python.stri.executor": "Run",
+    "Python.while_test.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -136,7 +137,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.for_test">
     <configuration name="change_type" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-fistmonth" />
       <option name="ENV_FILES" value="" />
@@ -162,8 +163,60 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="for_test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python-fistmonth" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/python_study01" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/python_study01/for_test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="while_test" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python-fistmonth" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/python_study01" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/python_study01/while_test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.for_test" />
+        <item itemvalue="Python.while_test" />
         <item itemvalue="Python.change_type" />
       </list>
     </recent_temporary>
@@ -205,7 +258,9 @@
       <workItem from="1795420194366" duration="223000" />
       <workItem from="1795420429594" duration="496000" />
       <workItem from="1795420933436" duration="3897000" />
-      <workItem from="1795437944057" duration="5643000" />
+      <workItem from="1795437944057" duration="6144000" />
+      <workItem from="1795508867123" duration="4627000" />
+      <workItem from="1795655937261" duration="8455000" />
     </task>
     <task id="LOCAL-00001" summary="fix:第一个文件">
       <option name="closed" value="true" />
@@ -231,7 +286,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795421037266</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="fix:输出/条件控制/模式匹配">
+      <option name="closed" value="true" />
+      <created>1795445144823</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1795445144823</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -252,15 +315,59 @@
     <MESSAGE value="fix:第一个文件" />
     <MESSAGE value="fix:随机数" />
     <MESSAGE value="fix:字符类型/字符串拼接" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix:字符类型/字符串拼接" />
+    <MESSAGE value="fix:输出/条件控制/模式匹配" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix:输出/条件控制/模式匹配" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/while_test.py</url>
+          <line>4</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/while_test.py</url>
+          <line>5</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/for_test.py</url>
+          <line>4</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/for_test.py</url>
+          <line>5</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/for_test.py</url>
+          <line>3</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/for_test.py</url>
+          <line>15</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/python_study01/for_test.py</url>
+          <line>14</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python_FistMonth$matchCase_test.coverage" NAME="matchCase_test Coverage Results" MODIFIED="1795444383337" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$while_test.coverage" NAME="while_test Coverage Results" MODIFIED="1795509413950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$01_first.coverage" NAME="01.first 覆盖结果" MODIFIED="1795169221647" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$change_type.coverage" NAME="change_type Coverage Results" MODIFIED="1795420144613" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$change_type.coverage" NAME="change_type Coverage Results" MODIFIED="1795509111264" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$py_type.coverage" NAME="py_type Coverage Results" MODIFIED="1795420962270" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$ifelse.coverage" NAME="ifelse Coverage Results" MODIFIED="1795442154257" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$input_test.coverage" NAME="input_test Coverage Results" MODIFIED="1795423293944" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$for_test.coverage" NAME="for_test Coverage Results" MODIFIED="1795663657725" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$stri.coverage" NAME="stri 覆盖结果" MODIFIED="1795415595676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
   </component>
 </project>
