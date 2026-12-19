@@ -4,20 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f420c2da-847c-4efa-8a31-518dcb1c0da0" name="更改" comment="fix:列表/set/str/tupe">
-      <change afterPath="$PROJECT_DIR$/common/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common/my_funtion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common/my_var.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/02hanshu/budingchangcanshu_anddigui_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/02hanshu/chuancanfangshi_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/02hanshu/del_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/02hanshu/modele02.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/02hanshu/modele_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/python_study01/date_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/python_study01/dict_test.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/面向对象/01面向对象基础.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/面向对象/anli.py" afterDir="false" />
+    <list default="true" id="f420c2da-847c-4efa-8a31-518dcb1c0da0" name="更改" comment="feat:函数/导包/面向对象基础">
+      <change afterPath="$PROJECT_DIR$/src/面向对象/02面向对象重写.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/面向对象/03多态鸭子写法.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/面向对象/04library_anli.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/面向对象/01面向对象基础.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/面向对象/01面向对象基础.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,61 +45,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000709950672595" />
-      <entry key="MS500" value="1.2545374440667116" />
-      <entry key="S2" value="2.2774284969220906" />
-      <entry key="S5" value="4.2109691171809756" />
-      <entry key="S10" value="7.256729429015419" />
-      <entry key="S30" value="13.369627642406288" />
-      <entry key="S60" value="16.2827698827389" />
-      <entry key="M2" value="18.575544774887902" />
-      <entry key="M5" value="25.322495459598077" />
-      <entry key="M10" value="49.95994043995659" />
-      <entry key="M15" value="79.9935109145658" />
-      <entry key="M30" value="156.54788755519812" />
-      <entry key="H1" value="256.6481458061452" />
-      <entry key="H2" value="400.5917940344461" />
-      <entry key="H4" value="673.612260388621" />
-      <entry key="D1" value="2383.2974106957868" />
-      <entry key="W1" value="3506.518777711608" />
+      <entry key="MS100" value="1.000002282574352" />
+      <entry key="MS500" value="1.1055169218081562" />
+      <entry key="S2" value="1.9748688164838861" />
+      <entry key="S5" value="2.7360690731305706" />
+      <entry key="S10" value="3.3168084298558718" />
+      <entry key="S30" value="4.419517215351293" />
+      <entry key="S60" value="5.061072961280382" />
+      <entry key="M2" value="5.818868429068308" />
+      <entry key="M5" value="9.448748522075435" />
+      <entry key="M10" value="18.343625598051815" />
+      <entry key="M15" value="30.633470212741255" />
+      <entry key="M30" value="79.69098559517637" />
+      <entry key="H1" value="186.09655996845058" />
+      <entry key="H2" value="349.36345332640735" />
+      <entry key="H4" value="596.1793392818198" />
+      <entry key="D1" value="2470.3093450395477" />
+      <entry key="W1" value="4169.470175760013" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.0758337172783985E-199" />
-      <entry key="S2" value="2.1348501148120668E-50" />
-      <entry key="S5" value="1.4185847338126696E-20" />
-      <entry key="S10" value="1.5776310638457716E-10" />
-      <entry key="S30" value="0.0012072315110570747" />
-      <entry key="S60" value="0.07140744414568352" />
-      <entry key="M2" value="0.5937514253509812" />
-      <entry key="M5" value="3.3982200237570717" />
-      <entry key="M10" value="10.44814446197962" />
-      <entry key="M15" value="17.761254813775654" />
-      <entry key="M30" value="34.84929337975066" />
-      <entry key="H1" value="55.6213278675767" />
-      <entry key="H2" value="84.57546831816728" />
-      <entry key="H4" value="143.46143923024593" />
-      <entry key="D1" value="591.4218431001417" />
-      <entry key="W1" value="913.0917119212689" />
+      <entry key="MS100" value="7.086132872479477E-153" />
+      <entry key="MS500" value="3.716052647847856E-31" />
+      <entry key="S2" value="2.4689964448120928E-8" />
+      <entry key="S5" value="9.057496728257907E-4" />
+      <entry key="S10" value="0.03009567532332553" />
+      <entry key="S30" value="0.3112315494690773" />
+      <entry key="S60" value="0.5713200565530749" />
+      <entry key="M2" value="0.8900781240121493" />
+      <entry key="M5" value="1.9504306308430963" />
+      <entry key="M10" value="4.72868525597749" />
+      <entry key="M15" value="8.61341311221116" />
+      <entry key="M30" value="23.538481982881688" />
+      <entry key="H1" value="53.15740898438891" />
+      <entry key="H2" value="94.28868588483418" />
+      <entry key="H4" value="151.68465056949196" />
+      <entry key="D1" value="618.5261982925388" />
+      <entry key="W1" value="1080.9402862865918" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9666268659377705" />
-      <entry key="MS500" value="1.2461948283769781" />
-      <entry key="S2" value="2.2737156134646828" />
-      <entry key="S5" value="4.208211872632674" />
-      <entry key="S10" value="7.254372053916021" />
-      <entry key="S30" value="13.369336914905665" />
-      <entry key="S60" value="16.35127625553381" />
-      <entry key="M2" value="19.158125848796825" />
-      <entry key="M5" value="28.694813307981104" />
-      <entry key="M10" value="60.37054409318697" />
-      <entry key="M15" value="97.71250435206659" />
-      <entry key="M30" value="191.35518606323996" />
-      <entry key="H1" value="312.23560152238144" />
-      <entry key="H2" value="485.14117308342327" />
-      <entry key="H4" value="817.050713047228" />
-      <entry key="D1" value="2974.7028696900925" />
-      <entry key="W1" value="4419.606908579743" />
+      <entry key="MS100" value="0.9330351065429524" />
+      <entry key="MS500" value="1.0901527784514047" />
+      <entry key="S2" value="1.9676885154850712" />
+      <entry key="S5" value="2.7328170268954612" />
+      <entry key="S10" value="3.34284435317021" />
+      <entry key="S30" value="4.724118136980578" />
+      <entry key="S60" value="5.625810377073612" />
+      <entry key="M2" value="6.700202078307922" />
+      <entry key="M5" value="11.38499150992431" />
+      <entry key="M10" value="23.05330136016976" />
+      <entry key="M15" value="39.223066579563564" />
+      <entry key="M30" value="103.1932217761705" />
+      <entry key="H1" value="239.2092530824956" />
+      <entry key="H2" value="443.6111177390592" />
+      <entry key="H4" value="747.8317034831722" />
+      <entry key="D1" value="3088.816693356709" />
+      <entry key="W1" value="5250.405953373479" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,6 +116,9 @@
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Python.01.first.executor&quot;: &quot;Run&quot;,
     &quot;Python.01面向对象基础.executor&quot;: &quot;Run&quot;,
+    &quot;Python.02面向对象重写.executor&quot;: &quot;Run&quot;,
+    &quot;Python.03多态鸭子写法.executor&quot;: &quot;Run&quot;,
+    &quot;Python.04library_anli.executor&quot;: &quot;Run&quot;,
     &quot;Python.__init__.executor&quot;: &quot;Run&quot;,
     &quot;Python.anli.executor&quot;: &quot;Run&quot;,
     &quot;Python.budingchangcanshu_test.executor&quot;: &quot;Run&quot;,
@@ -163,7 +158,32 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Python.change_type">
+  <component name="RunManager">
+    <configuration name="03多态鸭子写法" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python-fistmonth" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/面向对象" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/面向对象/03多态鸭子写法.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="change_type" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-fistmonth" />
       <option name="ENV_FILES" value="" />
@@ -316,6 +336,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.03多态鸭子写法" />
         <item itemvalue="Python.for_test" />
         <item itemvalue="Python.while_test" />
         <item itemvalue="Python.change_type" />
@@ -374,6 +395,11 @@
       <workItem from="1796732631213" duration="6434000" />
       <workItem from="1796781342846" duration="10788000" />
       <workItem from="1797140771634" duration="19427000" />
+      <workItem from="1797210854964" duration="10524000" />
+      <workItem from="1797318699401" duration="7685000" />
+      <workItem from="1797495105583" duration="3258000" />
+      <workItem from="1797560208110" duration="8037000" />
+      <workItem from="1797666083064" duration="5798000" />
     </task>
     <task id="LOCAL-00001" summary="fix:第一个文件">
       <option name="closed" value="true" />
@@ -423,7 +449,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796176410656</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="feat:函数/导包/面向对象基础">
+      <option name="closed" value="true" />
+      <created>1797210916611</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1797210916611</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -447,7 +481,8 @@
     <MESSAGE value="fix:输出/条件控制/模式匹配" />
     <MESSAGE value="fix:for/while" />
     <MESSAGE value="fix:列表/set/str/tupe" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix:列表/set/str/tupe" />
+    <MESSAGE value="feat:函数/导包/面向对象基础" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat:函数/导包/面向对象基础" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -517,32 +552,55 @@
           <line>163</line>
           <option name="timeStamp" value="15" />
         </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/面向对象/04library_anli.py</url>
+          <line>56</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/面向对象/04library_anli.py</url>
+          <line>57</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/面向对象/04library_anli.py</url>
+          <line>61</line>
+          <option name="timeStamp" value="24" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/面向对象/04library_anli.py</url>
+          <line>62</line>
+          <option name="timeStamp" value="25" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python_FistMonth$anli.coverage" NAME="anli Coverage Results" MODIFIED="1797168135238" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/面向对象" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$date_test.coverage" NAME="date_test Coverage Results" MODIFIED="1796463012948" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$chuancanfangshi_test.coverage" NAME="chuancanfangshi_test Coverage Results" MODIFIED="1796783964636" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$02.coverage" NAME="02面向对象重写 Coverage Results" MODIFIED="1797218428757" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/面向对象" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$del_test.coverage" NAME="del_test Coverage Results" MODIFIED="1796738808590" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$01_first.coverage" NAME="01.first 覆盖结果" MODIFIED="1795169221647" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$change_type.coverage" NAME="change_type Coverage Results" MODIFIED="1795509111264" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$modele02.coverage" NAME="modele02 Coverage Results" MODIFIED="1797150489528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$list_test.coverage" NAME="list_test Coverage Results" MODIFIED="1795750418041" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$budingchangcanshu_test.coverage" NAME="budingchangcanshu_test Coverage Results" MODIFIED="1797144813208" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$for_test.coverage" NAME="for_test Coverage Results" MODIFIED="1795663657725" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1797150396439" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/common" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$stri.coverage" NAME="stri 覆盖结果" MODIFIED="1795415595676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$set_test.coverage" NAME="set_test Coverage Results" MODIFIED="1796135424056" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$modele_test.coverage" NAME="modele_test Coverage Results" MODIFIED="1797148326214" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$matchCase_test.coverage" NAME="matchCase_test Coverage Results" MODIFIED="1795444383337" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$dict_test.coverage" NAME="dict_test Coverage Results" MODIFIED="1796293936646" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$04library_anli.coverage" NAME="04library_anli Coverage Results" MODIFIED="1797671658635" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/面向对象" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$01.coverage" NAME="01面向对象基础 Coverage Results" MODIFIED="1797157145089" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/面向对象" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$while_test.coverage" NAME="while_test Coverage Results" MODIFIED="1795509413950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
-    <SUITE FILE_PATH="coverage/Python_FistMonth$string_test.coverage" NAME="string_test Coverage Results" MODIFIED="1796044215720" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$py_type.coverage" NAME="py_type Coverage Results" MODIFIED="1795420962270" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$ifelse.coverage" NAME="ifelse Coverage Results" MODIFIED="1795442154257" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$input_test.coverage" NAME="input_test Coverage Results" MODIFIED="1795423293944" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$date_test.coverage" NAME="date_test Coverage Results" MODIFIED="1796463012948" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$chuancanfangshi_test.coverage" NAME="chuancanfangshi_test Coverage Results" MODIFIED="1796783964636" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/02hanshu" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$01_first.coverage" NAME="01.first 覆盖结果" MODIFIED="1795169221647" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$list_test.coverage" NAME="list_test Coverage Results" MODIFIED="1795750418041" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$for_test.coverage" NAME="for_test Coverage Results" MODIFIED="1795663657725" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1797150396439" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/common" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$stri.coverage" NAME="stri 覆盖结果" MODIFIED="1795415595676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$while_test.coverage" NAME="while_test Coverage Results" MODIFIED="1795509413950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$string_test.coverage" NAME="string_test Coverage Results" MODIFIED="1796044215720" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
+    <SUITE FILE_PATH="coverage/Python_FistMonth$03.coverage" NAME="03多态鸭子写法 Coverage Results" MODIFIED="1797237697072" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/面向对象" />
     <SUITE FILE_PATH="coverage/Python_FistMonth$tupe_test.coverage" NAME="tupe_test Coverage Results" MODIFIED="1796050651835" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/python_study01" />
   </component>
 </project>

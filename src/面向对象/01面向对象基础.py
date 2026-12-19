@@ -2,7 +2,7 @@ class Student:
     #类属性,所有方法中都有的属性,共享
     yuwen =99
     # __init__ 初始化方法,在创建对象的时候进行调用
-    # self 类中定义方法的第一个参数,标识当前创建的实例对象
+    # self 类中定义方法的第一个参数,表示当前创建的实例对象
     def __init__(self, name: str, age: int, score: float):
         self.name = name
         self.age = age
